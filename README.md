@@ -3,7 +3,7 @@
 Incoming MS in Artificial Intelligence at **Columbia University**.
 Currently Pre-Doctoral Fellow at the **Indian Institute of Science**, Bangalore.
 
-I work on where vision–language models fail, and why.
+I build vision–language models and the evaluations that hold them to account.
 
 📄 [Google Scholar](https://scholar.google.com/citations?user=gEoCH24AAAAJ&hl=en) ·
 🌐 [ignoreandfly.github.io](https://ignoreandfly.github.io/) ·
