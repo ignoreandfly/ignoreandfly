@@ -1,6 +1,6 @@
 # Siddhant Bharadwaj
 
-Incoming MS in Artificial Intelligence at **Columbia University**.
+Incoming AI at **Columbia University**.
 Currently Pre-Doctoral Fellow at the **Indian Institute of Science**, Bangalore.
 
 I build vision–language models and the evaluations that hold them to account.
