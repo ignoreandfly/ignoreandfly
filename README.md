@@ -1,42 +1,19 @@
-# Siddhant Bharadwaj
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="banner-static.svg">
+  <img src="banner.svg" alt="Siddhant Bharadwaj. Find where models fail, then train them to do better." width="100%">
+</picture>
 
-Incoming AI at **Columbia University**.
-Currently Pre-Doctoral Fellow at the **Indian Institute of Science**, Bangalore.
+MS at **Columbia University**. I work on **evaluation** and **post-training** of LLMs and MLLMs, and on AI for **healthcare**. Before this, I helped develop [Aarogya Aarohan](https://www.tanuh.ai/solutions/oral-cancer), an oral cancer screening tool, at IISc.
 
-I build vision–language models and the evaluations that hold them to account.
+**Selected papers**
 
-📄 [Google Scholar](https://scholar.google.com/citations?user=gEoCH24AAAAJ&hl=en) ·
-🌐 [ignoreandfly.github.io](https://ignoreandfly.github.io/) ·
-✉️ siddhant0701@gmail.com
+- **Do Medical Vision Language Models Actually See?** WACV 2027, FABRIC Workshop · [paper](https://openaccess.thecvf.com/content/WACV2027W/FABRIC/html/Zafar_Do_Medical_Vision_Language_Models_Actually_See_A_Counterfactual_Grounding_WACVW_2027_paper.html)
+- **Medmarks**, an LLM benchmark suite for medical tasks. NeurIPS 2026 · [paper](https://arxiv.org/abs/2605.01417) · [code](https://github.com/MedARC-AI/medmarks)
+- **Where Do Vision-Language Models Fail?** CVPR 2026, EarthVision Workshop · [paper](https://arxiv.org/abs/2604.16248) · [code](https://github.com/ignoreandfly/VLM-GeoBench)
 
----
+**Open source**
 
-## Selected work
+- [VLMEvalKit](https://github.com/open-compass/VLMEvalKit): added two spatial reasoning benchmarks for vision-language models
+- [Tayavision](https://github.com/Cohere-Labs-Community/expedition-tayavision): added multilingual evaluation configs and an image-free baseline
 
-**[VLM-GeoBench](https://github.com/ignoreandfly/VLM-GeoBench)**
-Nine VLMs benchmarked on country-level geolocalization across three datasets, with
-**GER**, a metric for whether a model's wrong answer is visually justified. LoRA
-fine-tuning took InternVL2.5-1B from 40.4% to 79.4% country-level accuracy.
-
-**[ScaleVLM](https://github.com/ignoreandfly/ScaleVLM)**
-Re-scores object recognition stratified by how much of the frame the object occupies.
-CLIP drops from 81.5% on large objects to 18.9% on tiny ones; SmolVLM holds 98.5–99.7%
-across every size bin with fewer parameters — architecture, not scale, decides.
-
-**Oral cancer screening at population scale** 
-Lightweight Transformer–CNN hybrids for edge-deployed, offline-first screening in the
-Aarogya Aarohan app, live across six Indian states. 30,000+ individuals screened;
-89.7% sensitivity and 99.2% NPV in prospective validation on 8,673 images from 3,936
-participants.
-
-## Open-source contributions
-
-**[Cohere-Labs-Community/expedition-tayavision](https://github.com/Cohere-Labs-Community/expedition-tayavision)**
-Added per-language xMMMU evaluation configs and a blind (image-free) baseline
-to separate genuine visual grounding from language-prior performance.
-
-**[open-compass/VLMEvalKit](https://github.com/open-compass/VLMEvalKit)**
-Added support for two vision–language spatial reasoning benchmarks.
-
-**[MedARC-AI/medmarks](https://github.com/MedARC-AI/medmarks)**
-Co-author on the accompanying evaluation suite paper.
+[Website](https://ignoreandfly.github.io/) · [Scholar](https://scholar.google.com/citations?user=gEoCH24AAAAJ&hl=en) · [X](https://x.com/ignoreandfly) · [Email](mailto:siddhant0701@gmail.com)
