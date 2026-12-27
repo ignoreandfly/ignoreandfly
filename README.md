@@ -3,7 +3,7 @@
   <img src="banner.svg" alt="Siddhant Bharadwaj. Find where models fail, then train them to do better." width="100%">
 </picture>
 
-MS at **Columbia University**. I work on **evaluation** and **post-training** of LLMs and MLLMs, and on AI for **healthcare**. Before this, I helped develop [Aarogya Aarohan](https://www.tanuh.ai/solutions/oral-cancer), an oral cancer screening tool, at IISc.
+MS at **Columbia University**. I work on **evaluation** and **post-training** of LLMs and MLLMs, and on AI for **healthcare**. Before this, I helped develop [Aarogya Aarohan](https://www.tanuh.ai/solutions/oral-cancer), an oral cancer screening tool that has reached 80,000+ people across India, at IISc.
 
 **Selected papers**
 
